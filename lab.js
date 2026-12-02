@@ -19,7 +19,7 @@ try {
     root.style.overflow = "hidden";
     const frame = document.createElement("iframe");
     frame.title = "Yuva move-in planner";
-    frame.src = "./Yuva_%20Move-in%20list%20helper.html";
+    frame.src = "./labs/upgraded/index.html";
     frame.style.cssText = "display:block;width:100%;height:100%;border:0;";
     root.append(frame);
   } else {
