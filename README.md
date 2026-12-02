@@ -2,19 +2,33 @@
 
 **Yuva** means “nest” or “home” in Turkish. It helps you turn a move into a room-by-room checklist: what you still need, what you already have, and what you can afford. In the full versions, the isometric house fills with furniture as you check off items.
 
+[![Yuva — Make it home. Plan every room. Track every purchase.](./review/yuva-banner.png)](https://hilalys.github.io/yuva/?v=primary)
+
 [Open Yuva](https://hilalys.github.io/yuva/) · [Compare the designs and watch the demos](https://hilalys.github.io/yuva/review/)
 
-[![Yuva Primary: a colorful isometric home beside a room-grouped checklist and budget](./review/shots/yuva-primary.png)](https://hilalys.github.io/yuva/?v=primary)
+## What Yuva can do
+
+- Build a room-by-room move-in checklist, including whole-home essentials.
+- Personalize the list for the household and rooms moving in.
+- Track To buy, Bought, and Have it status for every item.
+- Set quantities, prices, priorities, subcategories, notes, stores, and product links.
+- Favorite items and filter or sort by status, room, priority, price, and search.
+- Select multiple items for bulk edits and see progress as the house fills in.
+- Set a total budget and see bought, remaining, over-budget, room, and priority totals.
+- Import JSON or CSV files and export JSON, CSV, PDF, or ZIP backups.
+- Switch between light and dark themes.
+- Save progress automatically in the current browser, with no account required.
 
 ## Three ways to plan a move
 
 | Version | What to try | Silent demo |
 | --- | --- | --- |
-| [**Primary**](https://hilalys.github.io/yuva/?v=primary) | Scroll the full-page checklist while the floor plan stays in view on desktop. Pick the kitchen and mark the espresso machine bought. | [Watch Primary (0:40)](https://hilalys.github.io/yuva/review/demos/yuva-primary.mp4) |
-| [**Modern**](https://hilalys.github.io/yuva/?v=modern) | Explore the same checklist and floor plan in a quieter layout. Mark an item “Have it” and see how it affects your budget. | [Watch Modern (0:40)](https://hilalys.github.io/yuva/review/demos/yuva-modern.mp4) |
-| [**Basic**](https://hilalys.github.io/yuva/?v=basic) | Choose a home size, household size, and whether kids or pets are moving in. Yuva generates a checklist without pricing or a floor plan. | [Watch Basic (0:40)](https://hilalys.github.io/yuva/review/demos/yuva-basic.mp4) |
+| [**Primary**](https://hilalys.github.io/yuva/?v=primary) | Use the full room planner: personalize the home, add essentials, filter and edit items, manage links and favorites, set a budget, and import or export the list. | [Watch Primary](https://hilalys.github.io/yuva/review/demos/yuva-primary.mp4) |
+| [**Modern**](https://hilalys.github.io/yuva/?v=modern) | Explore a quieter architectural workspace with the room list, budget, and interactive house. | [Watch Modern](https://hilalys.github.io/yuva/review/demos/yuva-modern.mp4) |
+| [**Basic**](https://hilalys.github.io/yuva/?v=basic) | Choose a home size, household size, and whether kids or pets are moving in. Yuva generates a practical starter checklist. | [Watch Basic](https://hilalys.github.io/yuva/review/demos/yuva-basic.mp4) |
+| [**Classic**](https://hilalys.github.io/yuva/?v=classic) | Use the original cut-paper visual version and see its bold room colors, house plan, and grouped checklist. | [Open Classic](https://hilalys.github.io/yuva/?v=classic) |
 
-Use the version picker or the `[` and `]` keys to switch. Each version saves its progress separately in the current browser. No accounts or server are needed. Starter prices are estimates, not live quotes; “Have it” items don't count as spending. Primary and Modern use a fixed floor plan.
+Use the version picker or the `[` and `]` keys to switch. Each version saves its progress separately in the current browser. No accounts or server are needed. Starter prices are estimates, not live quotes; “Have it” items do not count as spending. Primary and Modern include the fixed floor plan.
 
 ## About the workshop
 
