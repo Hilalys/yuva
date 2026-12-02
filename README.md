@@ -1,6 +1,5 @@
 # Yuva — a move-in planner
 
-I found the demos were mostly static. Replacement videos are recorded locally but not yet committed or published.
 
 **Yuva** means “nest” or “home” in Turkish. It helps you turn a move into a room-by-room checklist: what you still need, what you already have, and what you can afford. In the full versions, the isometric house fills with furniture as you check off items.
 
