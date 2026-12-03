@@ -1,5 +1,6 @@
 # Yuva — a move-in planner
 
+Yuva began with a couple setting up a home in Seattle. It became a design exercise for the **AI-First Design Workshop (UXPA Seattle)**
 
 **Yuva** means “nest” or “home” in Turkish. It helps you turn a move into a room-by-room checklist: what you still need, what you already have, and what you can afford. In the full versions, the isometric house fills with furniture as you check off items.
 
@@ -33,7 +34,7 @@ Use the version picker or the `[` and `]` keys to switch. Each version saves its
 
 ## About the workshop
 
-Yuva began with a couple setting up a home in Seattle. It became a design exercise for the **AI-First Design Workshop (UXPA Seattle)**: how much help should a move-in planner offer before it starts getting in the way?
+This is a design exercise for the **AI-First Design Workshop (UXPA Seattle)**: how 
 
 The project used a design system and a prompt playbook to turn one brief into three working prototypes. Primary follows the original cut-paper style; Modern explores a different visual hierarchy without dropping the core tools; Basic tests what can be removed entirely. The comparison page lets you try the same kitchen checklist task across all three.
 
