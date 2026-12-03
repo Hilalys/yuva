@@ -916,7 +916,7 @@ fieldset.fs > legend + * { clear: both; }
   <div class="dlg-head"><h2 id="findTitle">Find products and prices</h2><button type="button" class="icon-btn" data-close><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span class="sr-only">Close</span></button></div>
   <div class="dlg-body">
     <div id="findSetup" style="display:grid;gap:16px">
-      <p class="dlg-intro" id="findIntro"></p>
+      <p class="notice" id="findIntro"></p>
       <fieldset class="field"><legend>Which items</legend><div class="radios" id="fd-scope"><label><input type="radio" name="fscope" value="sel"><span id="fs-sel">Selected items</span></label><label><input type="radio" name="fscope" value="missing"><span id="fs-missing">Items without a price</span></label><label><input type="radio" name="fscope" value="todo"><span id="fs-todo">Everything still to buy</span></label></div></fieldset>
       <fieldset class="field"><legend>Choose products by</legend><div class="radios"><label><input type="radio" name="fcrit" value="value" checked><span>Best value for the price</span></label><label><input type="radio" name="fcrit" value="price"><span>Lowest price</span></label><label><input type="radio" name="fcrit" value="lasting"><span>Built to last</span></label><label><input type="radio" name="fcrit" value="rated"><span>Best reviewed</span></label></div></fieldset>
       <fieldset class="field"><legend>Also look for</legend><div class="radios checks" id="fd-extra"><label><input type="checkbox" value="small"><span>Fits small spaces</span></label><label><input type="checkbox" value="eco"><span>Lower-impact materials</span></label><label><input type="checkbox" value="tough"><span>Kid- and pet-proof</span></label><label><input type="checkbox" value="easy"><span>Easy to assemble</span></label></div></fieldset>
@@ -1731,8 +1731,7 @@ function renderSync() {
 }
 function renderBanner() {
   const b = $('#banner'); let msg = '', warn = false;
-  if (state.mode === 'local') msg = 'This copy isn’t connected to your saved list, so changes stay in this browser only. Open the list from Claude to see the shared version.';
-  else if (state.mode === 'readonly') msg = 'You can view this list, but editing is turned off for you.';
+  if (state.mode === 'readonly') msg = 'You can view this list, but editing is turned off for you.';
   else if (state.loadNote === 'slow') { msg = state.items.size ? 'Your saved list is taking a while to update, so what you see may be out of date.' : 'Your saved list is taking a while to load.'; warn = true; }
   else if (state.loadNote === 'error') { msg = 'Your saved list couldn’t be loaded. Reload the page to try again.'; warn = true; }
   b.textContent = msg; b.classList.toggle('show', !!msg); b.classList.toggle('warn', warn);
@@ -2393,7 +2392,7 @@ function openFinder(from, scope) {
   $('#fd-aiWrap').hidden = !caps.sample; $('#fd-ai').checked = !!caps.sample && o.ai !== false;
   $('#findIntro').textContent = caps.sample
     ? 'Yuva asks Claude to suggest a product for each item, with a typical price and a link that opens the search at a store. This page can’t read live store prices, so every price is an estimate to confirm on the store’s page.'
-    : 'Yuva adds a link for each item that opens the search at a store, tuned to your style. This page can’t read store prices, so type in the price you find there.';
+    : 'Yuva creates store search links but can’t fetch prices automatically. Open each link and enter the price in your list to include it in your budget.';
   setFindErr('fd-cap', ''); setFindErr('fd-stores', '');
   findPhase('setup');
   $('#findDlg').showModal(); $(`#findForm input[name="fscope"]:checked`).focus();

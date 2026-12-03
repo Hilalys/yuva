@@ -17,11 +17,57 @@ Yuva began with a couple setting up a home in Seattle. It became a design exerci
 - Favorite items and filter or sort by status, room, priority, price, and search.
 - Select multiple items for bulk edits and see progress as the house fills in.
 - Set a total budget and see bought, remaining, over-budget, room, and priority totals.
-- Import JSON or CSV files and export JSON, CSV, PDF, or ZIP backups.
+- Import JSON or CSV files and export JSON, CSV, PDF, Excel, or Markdown.
 - Switch between light and dark themes.
 - Save progress automatically in the current browser, with no account required.
 
-## Three ways to plan a move
+## Getting started with Primary
+
+```mermaid
+flowchart LR
+    A["Start a list"] --> B["Personalize your home or add basic essentials"]
+    B --> C["Choose a room and edit items"]
+    C --> D["Add prices and update status"]
+    D --> E["Review your budget"]
+    E --> F["Export a backup"]
+```
+
+1. **Build your list.** Select **Personalize** to describe your home, **Add basic essentials** for a starter list, or **Add item** to create your own.
+2. **Explore by room.** Select a room on the house or a category chip to filter the list. Search by name, notes, or store; use the status, priority, favorite, and price filters to narrow it further.
+3. **Make it yours.** Edit an item to add a quantity, price per unit, product link, store, notes, priority, or favorite. Select items to apply bulk actions.
+4. **Track progress.** Change each item's status as you go. The list and the house update to show what's checked off.
+5. **Plan spending.** Set a total budget and review planned, bought, and remaining amounts by room and priority.
+
+### How the budget works
+
+```mermaid
+flowchart LR
+    A["Unit price × quantity"] --> B{"Item status"}
+    B -->|"To buy"| C["Still to buy"]
+    B -->|"Bought"| D["Bought so far"]
+    B -->|"Have it"| E["Excluded from spending"]
+    C --> F["Planned total"]
+    D --> F
+    F --> G["Compare with your budget"]
+```
+
+Items without prices are shown separately and aren't included in the planned total until you enter a price. **Have it** means you already own the item, so it doesn't count as spending.
+
+## Saving your list and entering prices
+
+The Primary list is saved in this browser, not synced between devices. Clearing browser data can remove it. To keep a portable copy, choose **Export → JSON backup**. On another device, open **Export → Import** and choose the file. Select **Replace the whole list** to restore its saved budget as well as its items; this removes items not in the backup. The backup does not include your home profile, layout, or uploaded floor plan.
+
+**Find products and prices** creates store-search links; it does not fetch prices automatically. Open a link, then enter the price in the item's price field. Yuva includes entered prices in the budget.
+
+```mermaid
+flowchart LR
+    A["Find products and prices"] --> B["Add store-search links"]
+    B --> C["Open a link and check the price"]
+    C --> D["Enter the price on your item"]
+    D --> E["See the updated budget"]
+```
+
+## Four ways to plan a move
 
 | Version | What to try | Silent demo |
 | --- | --- | --- |
