@@ -1731,8 +1731,7 @@ function renderSync() {
 }
 function renderBanner() {
   const b = $('#banner'); let msg = '', warn = false;
-  if (state.mode === 'local') msg = 'This copy isn’t connected to your saved list, so changes stay in this browser only. Open the list from Claude to see the shared version.';
-  else if (state.mode === 'readonly') msg = 'You can view this list, but editing is turned off for you.';
+  if (state.mode === 'readonly') msg = 'You can view this list, but editing is turned off for you.';
   else if (state.loadNote === 'slow') { msg = state.items.size ? 'Your saved list is taking a while to update, so what you see may be out of date.' : 'Your saved list is taking a while to load.'; warn = true; }
   else if (state.loadNote === 'error') { msg = 'Your saved list couldn’t be loaded. Reload the page to try again.'; warn = true; }
   b.textContent = msg; b.classList.toggle('show', !!msg); b.classList.toggle('warn', warn);
