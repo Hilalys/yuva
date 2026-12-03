@@ -17,11 +17,17 @@ Yuva began with a couple setting up a home in Seattle. It became a design exerci
 - Favorite items and filter or sort by status, room, priority, price, and search.
 - Select multiple items for bulk edits and see progress as the house fills in.
 - Set a total budget and see bought, remaining, over-budget, room, and priority totals.
-- Import JSON or CSV files and export JSON, CSV, PDF, or ZIP backups.
+- Import JSON or CSV files and export JSON, CSV, PDF, Excel, or Markdown.
 - Switch between light and dark themes.
 - Save progress automatically in the current browser, with no account required.
 
-## Three ways to plan a move
+## Saving your list and entering prices
+
+The Primary list is saved in this browser, not synced between devices. Clearing browser data can remove it. To keep a portable copy, choose **Export → JSON backup**. On another device, open **Export → Import** and choose the file. Select **Replace the whole list** to restore its saved budget as well as its items; this removes items not in the backup. The backup does not include your home profile, layout, or uploaded floor plan.
+
+**Find products and prices** creates store-search links; it does not fetch prices automatically. Open a link, then enter the price in the item's price field. Yuva includes entered prices in the budget.
+
+## Four ways to plan a move
 
 | Version | What to try | Silent demo |
 | --- | --- | --- |
