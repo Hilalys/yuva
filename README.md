@@ -80,7 +80,7 @@ Use the version picker or the `[` and `]` keys to switch. Each version saves its
 
 ## About the workshop
 
-This is a design exercise for the **AI-First Design Workshop (UXPA Seattle)**: how 
+This is a design exercise for the **AI-First Design Workshop (UXPA Seattle)**:
 
 The project used a design system and a prompt playbook to turn one brief into three working prototypes. Primary follows the original cut-paper style; Modern explores a different visual hierarchy without dropping the core tools; Basic tests what can be removed entirely. The comparison page lets you try the same kitchen checklist task across all three.
 
