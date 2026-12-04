@@ -94,4 +94,8 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 Open [the app](http://127.0.0.1:8000/) or [the comparison page](http://127.0.0.1:8000/review/). Shared starter items, budget calculations, and browser persistence live in [`model.js`](./model.js); the three versions live under [`labs/`](./labs/).
 
+## License
+
+Yuva is available under the [MIT License](./LICENSE).
+
 
